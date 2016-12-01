@@ -9,3 +9,5 @@
 - [Run The Application]
 
 - [Application Template]
+
+- [Test the Application]
